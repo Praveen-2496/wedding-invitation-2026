@@ -4,9 +4,24 @@ const enter = document.getElementById('openIntro');
 const skip = document.getElementById('skipIntro');
 let entered = false;
 
+function showerPetals() {
+  const layer = document.getElementById('introPetals');
+  if (!layer) return;
+  for (let i = 0; i < 54; i++) {
+    const petal = document.createElement('i');
+    petal.className = 'intro-petal';
+    petal.style.left = `${Math.random() * 100}%`;
+    petal.style.setProperty('--dur', `${3.2 + Math.random() * 2.8}s`);
+    petal.style.setProperty('--drift', `${-90 + Math.random() * 180}px`);
+    petal.style.animationDelay = `${Math.random() * .9}s`;
+    layer.appendChild(petal);
+    setTimeout(() => petal.remove(), 7000);
+  }
+}
 function enterInvitation() {
   if (entered) return;
   entered = true;
+  showerPetals();
   intro.classList.add('hidden');
   document.body.classList.remove('intro-active');
 }
@@ -35,7 +50,7 @@ const observer = new IntersectionObserver((entries) => {
     }
   });
 }, {threshold: 0.12});
-document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+document.querySelectorAll('.reveal, [data-reveal]').forEach(el => observer.observe(el));
 
 const rsvp = document.getElementById('rsvpButton');
 const hostNumber = ''; // Add host WhatsApp number with country code, digits only, e.g. 91XXXXXXXXXX
