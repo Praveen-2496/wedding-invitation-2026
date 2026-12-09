@@ -1,28 +1,31 @@
-PRAGATHI & VIJAY KUMAR — WEDDING INVITATION
+PRAGATHI & VIJAY KUMAR — WEDDING INVITATION V2
 
-FILES
-- index.html: page content
-- style.css: design and responsive layout
-- script.js: language toggle, countdown, calendar downloads and RSVP
+Files:
+- index.html
+- style.css
+- script.js
+- assets/ganapathi-palace-intro.mp4
 
-UPLOAD
-Upload index.html, style.css, script.js to the root of your GitHub repository.
-Create an assets folder and optionally upload:
-- bride.jpg
-- groom.jpg
+WHAT THIS VERSION DOES
+- Uses the supplied second reference video's first 9.2 seconds as the opening clip (palace gate -> Ganapathi sanctum).
+- Then reveals a scrollable ivory, traditional editorial invitation inspired by the first supplied reference video.
+- Includes engagement and wedding only.
+- Includes the supplied Google Maps links for the mantappa and Anugraha Nilaya.
+- Includes placeholders for bride and groom photo carousels.
 
-KNOWN DETAILS
-Engagement: 19 December 2026
-Wedding: 20 December 2026
-Venue: Shankar Reddy Kalyana Mantapa, Lingasugur, Raichur, Karnataka, India
+IMPORTANT BEFORE FINAL PUBLICATION
+1. Upload the couple's photos when requested. Replace the photo placeholders with actual images.
+2. Confirm the exact spelling: "Anugraha Nilaya" / "Anugraha Nilay".
+3. Add the family's WhatsApp RSVP number in script.js (hostNumber).
+4. Add approved temple/mandap background photos as:
+   assets/temple-cover.jpg
+   assets/engagement-banner.jpg
+   assets/wedding-banner.jpg
+   (These are currently optional image slots; layout still works without them.)
+5. Verify the exact Google Maps pins on a phone.
+6. Confirm ceremony dates and times before sending to guests.
 
-IMPORTANT BEFORE SHARING
-1. Exact muhurta / ceremony times are not supplied, so the site says "to be announced".
-2. In script.js, set CONFIG.hostWhatsApp to the host number including country code, digits only.
-   Example format: 919876543210 (replace with the real number).
-3. Add bride.jpg and groom.jpg inside assets/ if you want photographs instead of the built-in initials illustration.
-4. Confirm the exact Google Maps pin with the family.
-5. Test the website on a phone and check every link before sharing.
+NO INSTALLATION REQUIRED
+Upload the extracted files to the root of your existing GitHub repository and commit. GitHub Pages will redeploy automatically.
 
-RSVP currently opens WhatsApp; it does not store guest responses in a database.
-No paid services or software installations are required.
+The opening clip is based on the user's supplied reference video and is muted; visitors tap to start it because mobile browsers restrict automatic video playback.
